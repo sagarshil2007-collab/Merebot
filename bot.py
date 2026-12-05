@@ -1,9 +1,12 @@
-import requests
+import requests 
+
+import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
 # ================= CONFIG =================
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"   # ðŸ‘ˆ Apna bot token daalein
+BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+
 
 # Number Info API (10 digit)
 NUM_API = "http://rajfflivebot.onrender.com/pub/rajfflive/api"
